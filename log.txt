@@ -83901,3 +83901,16 @@
 [URL] Status: FAILED | Time: 5026ms | http://pl.turtlesim.com (Err: timeout of 5000ms exceeded)
 ==================================================
 
+========== Test Batch: 12/6/2026, 10:51:58 AM ==========
+[System Task] P1 (Login) | Status: Success | Time: 1811ms
+--------------------------------------------------
+[URL] Time: 1314ms | Speed: 43856.16  B/s | http://nlm-api-cn.turtlesim.com/Users
+[URL] Time: 1214ms | Speed: 35776.77  B/s | http://physics-api-cn.turtlesim.com/Users
+[URL] Time: 864 ms | Speed: 304.40    B/s | http://physics-api-cn.turtlesim.com/Contents
+[URL] Time: 438 ms | Speed: 0.00      B/s | http://physics-api.turtlesim.com/Users
+[URL] Time: 489 ms | Speed: 0.00      B/s | http://nlm-api.turtlesim.com/Users
+[URL] Status: FAILED | Time: 5025ms | http://tu.netlogo.org (Err: timeout of 5000ms exceeded)
+[URL] Status: FAILED | Time: 5025ms | http://tu.netlogo.org (Err: timeout of 5000ms exceeded)
+[URL] Status: FAILED | Time: 5024ms | http://pl.turtlesim.com (Err: timeout of 5000ms exceeded)
+==================================================
+
