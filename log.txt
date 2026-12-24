@@ -84619,3 +84619,16 @@
 [URL] Time: 1266ms | Speed: 0.00      B/s | http://physics-api-cn.turtlesim.com/Contents
 ==================================================
 
+========== Test Batch: 12/24/2026, 1:43:06 PM ==========
+[System Task] P1 (Login) | Status: Success | Time: 1835ms
+--------------------------------------------------
+[URL] Time: 372 ms | Speed: 0.00      B/s | http://physics-api.turtlesim.com/Users
+[URL] Time: 749 ms | Speed: 0.00      B/s | http://physics-api-cn.turtlesim.com/Users
+[URL] Time: 1957ms | Speed: 0.00      B/s | http://nlm-api-cn.turtlesim.com/Users
+[URL] Time: 332 ms | Speed: 0.00      B/s | http://nlm-api.turtlesim.com/Users
+[URL] Time: 811 ms | Speed: 0.00      B/s | http://tu.netlogo.org
+[URL] Time: 585 ms | Speed: 0.00      B/s | http://tu.netlogo.org
+[URL] Time: 1476ms | Speed: 0.00      B/s | http://pl.turtlesim.com
+[URL] Time: 876 ms | Speed: 0.00      B/s | http://physics-api-cn.turtlesim.com/Contents
+==================================================
+
